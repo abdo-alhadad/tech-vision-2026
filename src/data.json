@@ -1,0 +1,140 @@
+{
+ "quarters": [
+  "Q1 2026",
+  "Q2 2026",
+  "Q3 2026",
+  "Q4 2026"
+ ],
+ "revenue": [
+  4.82,
+  5.36,
+  6.05,
+  6.71
+ ],
+ "headcount": [
+  214,
+  236,
+  251,
+  268
+ ],
+ "tickets": [
+  1240,
+  1108,
+  964,
+  872
+ ],
+ "services": [
+  {
+   "name": "Edge gateway",
+   "uptime": 99.98,
+   "p95": 42,
+   "status": "Healthy",
+   "regions": [
+    87,
+    89,
+    87,
+    95,
+    54,
+    53
+   ]
+  },
+  {
+   "name": "Billing API",
+   "uptime": 99.94,
+   "p95": 68,
+   "status": "Healthy",
+   "regions": [
+    95,
+    90,
+    53,
+    42,
+    87,
+    68
+   ]
+  },
+  {
+   "name": "Identity",
+   "uptime": 99.99,
+   "p95": 31,
+   "status": "Healthy",
+   "regions": [
+    48,
+    41,
+    98,
+    35,
+    80,
+    87
+   ]
+  },
+  {
+   "name": "Search",
+   "uptime": 99.72,
+   "p95": 128,
+   "status": "Degraded",
+   "regions": [
+    50,
+    31,
+    97,
+    38,
+    37,
+    34
+   ]
+  },
+  {
+   "name": "Notifications",
+   "uptime": 99.88,
+   "p95": 54,
+   "status": "Healthy",
+   "regions": [
+    54,
+    60,
+    33,
+    89,
+    71,
+    86
+   ]
+  },
+  {
+   "name": "Data pipeline",
+   "uptime": 99.41,
+   "p95": 214,
+   "status": "Watch",
+   "regions": [
+    55,
+    96,
+    59,
+    67,
+    93,
+    30
+   ]
+  }
+ ],
+ "regions": [
+  "Cairo",
+  "Dubai",
+  "Frankfurt",
+  "London",
+  "Singapore",
+  "Virginia"
+ ],
+ "risks": [
+  {
+   "title": "Search p95 above target",
+   "owner": "Platform",
+   "severity": "high",
+   "note": "Index rebuilds overlap peak traffic twice a week."
+  },
+  {
+   "title": "Data pipeline backlog",
+   "owner": "Data",
+   "severity": "medium",
+   "note": "Consumer lag grows 4% per week during batch windows."
+  },
+  {
+   "title": "Single-region failover untested",
+   "owner": "Infra",
+   "severity": "medium",
+   "note": "Last drill was in Q2; the runbook has changed since."
+  }
+ ]
+}
